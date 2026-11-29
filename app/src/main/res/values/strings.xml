@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">TezNet Booster</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Asosiy</string>
+    <string name="nav_optimizer">Tezlashtirish</string>
+    <string name="nav_downloader">Yuklovchi</string>
+
+    <!-- Hero & Status -->
+    <string name="hero_subtitle">Tezkor DNS va ko‘p oqimli ulanish</string>
+    <string name="boost_internet_cta">Internetni oshirish</string>
+    <string name="boost_active_title">Internet oshirildi</string>
+    <string name="boost_off_cta">O‘chirish</string>
+    <string name="boost_reconnecting">Tarmoq qayta ulanmoqda…</string>
+    <string name="boost_idle_status">Himoya va tezlashtirish o‘chiq</string>
+    <string name="boost_choose_level">Tezlashtirish darajasini tanlang</string>
+    <string name="boost_activate_cta">Yoqish</string>
+    <string name="cancel">Bekor qilish</string>
+
+    <!-- Tiers -->
+    <string name="tier_2x_title">2 baravar</string>
+    <string name="tier_2x_subtitle">Standart • Tezkor Cloudflare DNS va kesh</string>
+    <string name="tier_5x_title">5 baravar</string>
+    <string name="tier_5x_subtitle">Kuchli • Parallel DNS poygasi va CDN isitish</string>
+    <string name="tier_10x_title">10 baravar</string>
+    <string name="tier_10x_subtitle">Maksimal Turbo • 4x DNS, 8x yuklash va tezkor Telegram</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_status">Tezlashtirish holati</string>
+    <string name="notif_channel_alerts">Tezlashtirish xabarlari</string>
+    <string name="notif_title_active">Internet oshirildi • %1$s faol</string>
+    <string name="notif_body_active">↓ %1$s • ↑ %2$s • Ping: %3$s</string>
+    <string name="notif_alert_title">Internet oshirildi!</string>
+    <string name="notif_alert_body">%1$s rejimi yoqildi. Tarmoq va yuklab olish tezlashtirildi.</string>
+
+    <!-- Permissions -->
+    <string name="perm_banner_title">Bildirishnoma ruxsati kerak</string>
+    <string name="perm_banner_desc">Internet oshirilganini tepada ko‘rsatish uchun ruxsat bering.</string>
+    <string name="perm_grant_cta">Ruxsat berish</string>
+    <string name="vpn_perm_needed">Tarmoqni tezlashtirish uchun VPN ulanish ruxsatini tasdiqlang.</string>
+
+    <!-- Speed & Telemetry -->
+    <string name="speed_test_cta">Tezlikni tekshirish</string>
+    <string name="speed_testing">O‘lchanmoqda…</string>
+    <string name="prewarm_cta">Telegram va ilovalarni tezlashtirish</string>
+    <string name="downloader_title">Tezkor Yuklovchi</string>
+    <string name="downloader_subtitle">Fayllarni bir nechta oqimda tez yuklab olish</string>
+</resources>

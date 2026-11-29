@@ -1,0 +1,6 @@
+{
+  "name": "TezNet Booster",
+  "description": "Tezkor DNS va ko'p oqimli ulanish orqali internet tezligini optimallashtirish ilovasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
